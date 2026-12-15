@@ -1,0 +1,657 @@
+[
+ {
+  "uid": "item_0525",
+  "bucket": "A1_DIRECT",
+  "bin_path": "/mnt/binsec/xyq/emtaint_bof_verify/fw/golife_x.bin",
+  "base": "0x14000",
+  "cpu": "cortex_m0",
+  "caller": "0x1b17a",
+  "sink": "0x1b194",
+  "sink_kind": "memcpy",
+  "cap": 60,
+  "watch_size": 512,
+  "watch_base": "0x20008100",
+  "bufs": [
+   {
+    "addr": "0x20008100",
+    "size": 320,
+    "fields": [
+     [
+      0,
+      1,
+      7
+     ]
+    ]
+   },
+   {
+    "addr": "0x20008200",
+    "fill": "41",
+    "count": 256
+   }
+  ],
+  "args": [
+   {
+    "kind": "value",
+    "val": 65
+   },
+   {
+    "kind": "value",
+    "val": 66
+   },
+   {
+    "kind": "addr",
+    "val": "0x20008200"
+   },
+   {
+    "kind": "value",
+    "val": 255
+   },
+   {
+    "kind": "stack",
+    "slot": 4,
+    "val": "0x20008100"
+   }
+  ],
+  "out": "runs/item_0525.json"
+ },
+ {
+  "uid": "item_0530",
+  "bucket": "A1_DIRECT",
+  "bin_path": "/mnt/binsec/xyq/emtaint_bof_verify/fw/golife_x.bin",
+  "base": "0x14000",
+  "cpu": "cortex_m0",
+  "caller": "0x1e5b8",
+  "sink": "0x1e61a",
+  "sink_kind": "memcpy",
+  "cap": 124,
+  "watch_size": 512,
+  "watch_base": "0x200030B8",
+  "bufs": [
+   {
+    "addr": "0x200030B0",
+    "size": 16,
+    "fields": [
+     [
+      0,
+      1,
+      0
+     ],
+     [
+      2,
+      2,
+      0
+     ],
+     [
+      4,
+      4,
+      1
+     ]
+    ]
+   },
+   {
+    "addr": "0x20008000",
+    "size": 320,
+    "fields": [
+     [
+      8,
+      4,
+      536903936
+     ]
+    ]
+   },
+   {
+    "addr": "0x20008100",
+    "size": 320,
+    "fields": [
+     [
+      0,
+      2,
+      4
+     ],
+     [
+      2,
+      2,
+      124
+     ],
+     [
+      4,
+      1,
+      193
+     ]
+    ]
+   }
+  ],
+  "args": [
+   {
+    "kind": "addr",
+    "val": "0x20008000"
+   }
+  ],
+  "out": "runs/item_0530.json"
+ },
+ {
+  "uid": "item_0531",
+  "bucket": "A1_DIRECT",
+  "bin_path": "/mnt/binsec/xyq/emtaint_bof_verify/fw/golife_x.bin",
+  "base": "0x14000",
+  "cpu": "cortex_m0",
+  "caller": "0x20a64",
+  "sink": "0x20ac0",
+  "sink_kind": "memcpy",
+  "cap": 54,
+  "watch_size": 512,
+  "bufs": [
+   {
+    "addr": "0x20008200",
+    "fill": "41",
+    "count": 256
+   }
+  ],
+  "args": [
+   {
+    "kind": "value",
+    "val": 1671168
+   },
+   {
+    "kind": "addr",
+    "val": "0x20008100"
+   },
+   {
+    "kind": "value",
+    "val": 256
+   }
+  ],
+  "out": "runs/item_0531.json"
+ },
+ {
+  "uid": "raw_neg_17",
+  "bucket": "A4_NEG",
+  "bin_path": "/mnt/binsec/xyq/emtaint_bof_verify/fw/golife_x.bin",
+  "base": "0x14000",
+  "cpu": "cortex_m0",
+  "caller": "0x20b9a",
+  "sink": "0x20bc4",
+  "sink_kind": "memcpy",
+  "cap": 256,
+  "watch_size": 512,
+  "bufs": [
+   {
+    "addr": "0x20008200",
+    "fill": "41",
+    "count": 256
+   }
+  ],
+  "args": [
+   {
+    "kind": "value",
+    "val": 1671168
+   },
+   {
+    "kind": "addr",
+    "val": "0x20008200"
+   },
+   {
+    "kind": "value",
+    "val": 256
+   }
+  ],
+  "out": "runs/raw_neg_17.json"
+ },
+ {
+  "uid": "raw_neg_16",
+  "bucket": "A4_NEG(unbounded->adv REFUTED)",
+  "bin_path": "/mnt/binsec/xyq/emtaint_bof_verify/fw/golife_x.bin",
+  "base": "0x14000",
+  "cpu": "cortex_m0",
+  "caller": "0x1e1ec",
+  "sink": "0x1e2a8",
+  "sink_kind": "memcpy",
+  "cap": 56,
+  "watch_size": 512,
+  "bufs": [
+   {
+    "addr": "0x20002000",
+    "size": 32,
+    "fields": [
+     [
+      0,
+      4,
+      256
+     ],
+     [
+      4,
+      4,
+      8
+     ],
+     [
+      8,
+      4,
+      537067520
+     ],
+     [
+      16,
+      4,
+      0
+     ],
+     [
+      20,
+      1,
+      8
+     ]
+    ]
+   },
+   {
+    "addr": "0x20008000",
+    "size": 320,
+    "fields": [
+     [
+      1,
+      1,
+      45
+     ],
+     [
+      8,
+      4,
+      536903936
+     ]
+    ]
+   },
+   {
+    "addr": "0x20008100",
+    "size": 320,
+    "fields": [
+     [
+      0,
+      2,
+      4
+     ],
+     [
+      4,
+      1,
+      2
+     ],
+     [
+      5,
+      1,
+      255
+     ]
+    ]
+   }
+  ],
+  "args": [
+   {
+    "kind": "addr",
+    "val": "0x20008000"
+   }
+  ],
+  "out": "runs/raw_neg_16.json"
+ },
+ {
+  "uid": "raw_new_25",
+  "bucket": "A3_FIX900S",
+  "bin_path": "/mnt/binsec/xyq/emtaint_bof_verify/fw/golife_x.bin",
+  "base": "0x14000",
+  "cpu": "cortex_m0",
+  "caller": "0x1e1ec",
+  "sink": "0x1e2a8",
+  "sink_kind": "memcpy",
+  "cap": 60,
+  "watch_size": 512,
+  "bufs": [
+   {
+    "addr": "0x20002000",
+    "size": 32,
+    "fields": [
+     [
+      0,
+      4,
+      256
+     ],
+     [
+      4,
+      4,
+      8
+     ],
+     [
+      8,
+      4,
+      537067520
+     ],
+     [
+      16,
+      4,
+      0
+     ],
+     [
+      20,
+      1,
+      8
+     ]
+    ]
+   },
+   {
+    "addr": "0x20008000",
+    "size": 320,
+    "fields": [
+     [
+      1,
+      1,
+      45
+     ],
+     [
+      8,
+      4,
+      536903936
+     ]
+    ]
+   },
+   {
+    "addr": "0x20008100",
+    "size": 320,
+    "fields": [
+     [
+      0,
+      2,
+      4
+     ],
+     [
+      4,
+      1,
+      2
+     ],
+     [
+      5,
+      1,
+      255
+     ]
+    ]
+   }
+  ],
+  "args": [
+   {
+    "kind": "addr",
+    "val": "0x20008000"
+   }
+  ],
+  "out": "runs/raw_new_25.json"
+ },
+ {
+  "uid": "raw_new_26",
+  "bucket": "A3_FIX900S",
+  "bin_path": "/mnt/binsec/xyq/emtaint_bof_verify/fw/golife_x.bin",
+  "base": "0x14000",
+  "cpu": "cortex_m0",
+  "caller": "0x1e1ec",
+  "sink": "0x1e396",
+  "sink_kind": "memcpy",
+  "cap": 56,
+  "watch_size": 512,
+  "bufs": [
+   {
+    "addr": "0x20002000",
+    "size": 32,
+    "fields": [
+     [
+      0,
+      4,
+      256
+     ],
+     [
+      4,
+      4,
+      8
+     ],
+     [
+      8,
+      4,
+      537067520
+     ],
+     [
+      16,
+      4,
+      0
+     ],
+     [
+      20,
+      1,
+      8
+     ]
+    ]
+   },
+   {
+    "addr": "0x20008000",
+    "size": 320,
+    "fields": [
+     [
+      1,
+      1,
+      49
+     ],
+     [
+      8,
+      4,
+      536903936
+     ]
+    ]
+   },
+   {
+    "addr": "0x20008100",
+    "size": 320,
+    "fields": [
+     [
+      0,
+      2,
+      4
+     ],
+     [
+      4,
+      1,
+      2
+     ],
+     [
+      5,
+      1,
+      255
+     ]
+    ]
+   }
+  ],
+  "args": [
+   {
+    "kind": "addr",
+    "val": "0x20008000"
+   }
+  ],
+  "out": "runs/raw_new_26.json"
+ },
+ {
+  "uid": "raw_new_27",
+  "bucket": "A3_FIX900S",
+  "bin_path": "/mnt/binsec/xyq/emtaint_bof_verify/fw/golife_x.bin",
+  "base": "0x14000",
+  "cpu": "cortex_m0",
+  "caller": "0x1e1ec",
+  "sink": "0x1e566",
+  "sink_kind": "memcpy",
+  "cap": 68,
+  "watch_size": 512,
+  "bufs": [
+   {
+    "addr": "0x20008000",
+    "size": 320,
+    "fields": [
+     [
+      1,
+      1,
+      215
+     ],
+     [
+      8,
+      4,
+      536903936
+     ]
+    ]
+   },
+   {
+    "addr": "0x20008100",
+    "size": 320,
+    "fields": [
+     [
+      0,
+      2,
+      4
+     ],
+     [
+      2,
+      2,
+      65535
+     ],
+     [
+      4,
+      1,
+      42
+     ]
+    ]
+   },
+   {
+    "addr": "0x20003450",
+    "size": 4,
+    "fields": [
+     [
+      0,
+      4,
+      1
+     ]
+    ]
+   },
+   {
+    "addr": "0x20003430",
+    "size": 8,
+    "fields": [
+     [
+      0,
+      4,
+      536904704
+     ]
+    ]
+   },
+   {
+    "addr": "0x20008400",
+    "size": 16,
+    "fields": [
+     [
+      12,
+      4,
+      89909
+     ]
+    ]
+   }
+  ],
+  "args": [
+   {
+    "kind": "addr",
+    "val": "0x20008000"
+   }
+  ],
+  "out": "runs/raw_new_27.json"
+ },
+ {
+  "uid": "raw_new_24",
+  "bucket": "A3_FIX900S",
+  "bin_path": "/mnt/binsec/xyq/emtaint_bof_verify/fw/golife_x.bin",
+  "base": "0x14000",
+  "cpu": "cortex_m0",
+  "caller": "0x17d30",
+  "sink": "0x17ffa",
+  "sink_kind": "memcpy",
+  "cap": 56,
+  "watch_size": 512,
+  "bufs": [
+   {
+    "addr": "0x20002000",
+    "size": 32,
+    "fields": [
+     [
+      0,
+      4,
+      256
+     ],
+     [
+      4,
+      4,
+      8
+     ],
+     [
+      8,
+      4,
+      537067520
+     ],
+     [
+      16,
+      4,
+      0
+     ],
+     [
+      20,
+      1,
+      8
+     ]
+    ]
+   },
+   {
+    "addr": "0x20008000",
+    "size": 320,
+    "fields": [
+     [
+      8,
+      4,
+      536903936
+     ]
+    ]
+   },
+   {
+    "addr": "0x20008100",
+    "size": 320,
+    "fields": [
+     [
+      0,
+      2,
+      4
+     ],
+     [
+      2,
+      2,
+      64
+     ],
+     [
+      4,
+      1,
+      10
+     ],
+     [
+      6,
+      1,
+      2
+     ],
+     [
+      7,
+      1,
+      2
+     ],
+     [
+      8,
+      1,
+      255
+     ]
+    ]
+   }
+  ],
+  "args": [
+   {
+    "kind": "addr",
+    "val": "0x20008000"
+   }
+  ],
+  "out": "runs/raw_new_24.json"
+ }
+]
